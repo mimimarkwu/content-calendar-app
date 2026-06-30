@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Calendar — Quick Organize (mockup)</title>
+<link rel="stylesheet" href="mockup.css" />
+</head>
+<body>
+<div class="mock-banner">Static mockup · <b>05 — Quick Organize flow</b> · 3 steps shown side by side for review</div>
+
+<div style="filter:blur(2px);opacity:.4;padding:24px;">
+  <header class="app-header"><div class="logo"><span class="mark">▦</span> THE&nbsp;DESK</div></header>
+</div>
+
+<!-- The 3 dialog states are shown stacked so all can be reviewed at once -->
+<div style="display:flex;flex-direction:column;gap:26px;align-items:center;padding:30px 16px;">
+
+  <!-- STEP 1 — Conflict detection -->
+  <div class="modal" style="max-width:560px;">
+    <div class="modal-head"><h2><svg viewBox="0 0 24 24" width="16" height="16" style="vertical-align:-2px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Quick Organize</h2><button class="close">×</button></div>
+    <div class="modal-body">
+      <div class="steps">
+        <div class="step active"><div class="num">1</div>Sync badges</div>
+        <div class="step"><div class="num">2</div>Check overrides</div>
+        <div class="step"><div class="num">3</div>Apply ranking</div>
+      </div>
+      <p class="small muted">We found <b>2 cards</b> whose progress badge doesn't match their tasks. Sync them so urgency is accurate.</p>
+
+      <div class="conflict">
+        <div>
+          <div style="font-weight:600;">Summer Q&amp;A — overdue cut</div>
+          <div class="vs">badge <b>Not Started</b> → tasks say <b>In Production</b></div>
+        </div>
+        <button class="btn btn-sm btn-primary">Sync</button>
+      </div>
+      <div class="conflict">
+        <div>
+          <div style="font-weight:600;">Tutorial: lighting basics</div>
+          <div class="vs">badge <b>In Review</b> → tasks say <b>Ready to Publish</b></div>
+        </div>
+        <button class="btn btn-sm btn-primary">Sync</button>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost">Skip this step</button>
+      <button class="btn btn-primary">Sync all &amp; continue</button>
+    </div>
+  </div>
+
+  <!-- STEP 2 — Override check -->
+  <div class="modal" style="max-width:560px;">
+    <div class="modal-head"><h2><svg viewBox="0 0 24 24" width="16" height="16" style="vertical-align:-2px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Quick Organize</h2><button class="close">×</button></div>
+    <div class="modal-body">
+      <div class="steps">
+        <div class="step done"><div class="num">✓</div>Sync badges</div>
+        <div class="step active"><div class="num">2</div>Check overrides</div>
+        <div class="step"><div class="num">3</div>Apply ranking</div>
+      </div>
+      <p class="small muted"><b>1 card</b> has a locked urgency you set manually. Keep it, or release it so the engine can recompute?</p>
+
+      <div class="conflict">
+        <div>
+          <div style="font-weight:600;">Tutorial: lighting basics 🔒</div>
+          <div class="vs">locked at <span class="urgency ontrack" style="padding:2px 7px;">✅ On Track</span></div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button class="btn btn-sm">Release</button>
+          <button class="btn btn-sm btn-primary">Keep</button>
+        </div>
+      </div>
+
+      <label class="menu-row" style="margin-top:8px;">
+        <span class="small">Don't ask again — remember my choice</span>
+        <span class="switch"><input type="checkbox"><span class="track"></span></span>
+      </label>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost">Skip this step</button>
+      <button class="btn btn-primary">Continue</button>
+    </div>
+  </div>
+
+  <!-- STEP 3 — Apply ranking -->
+  <div class="modal" style="max-width:560px;">
+    <div class="modal-head"><h2><svg viewBox="0 0 24 24" width="16" height="16" style="vertical-align:-2px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Quick Organize</h2><button class="close">×</button></div>
+    <div class="modal-body">
+      <div class="steps">
+        <div class="step done"><div class="num">✓</div>Sync badges</div>
+        <div class="step done"><div class="num">✓</div>Check overrides</div>
+        <div class="step active"><div class="num">3</div>Apply ranking</div>
+      </div>
+      <p class="small muted">Urgency recalculated for all 6 entries. Here's the new breakdown:</p>
+
+      <div class="card-row" style="gap:14px;margin:6px 0 4px;">
+        <span class="urgency critical">🚨 Critical · 2</span>
+        <span class="urgency atrisk">⚠️ At Risk · 1</span>
+        <span class="urgency attention">⏳ Needs Attention · 1</span>
+        <span class="urgency ontrack">✅ On Track · 2</span>
+      </div>
+      <p class="small muted" style="margin-top:14px;">The grid has been re-sorted with the most urgent content first.</p>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-primary">Done</button>
+    </div>
+  </div>
+
+</div>
+<script src="theme.js"></script>
+</body>
+</html>

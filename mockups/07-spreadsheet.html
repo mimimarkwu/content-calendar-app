@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Calendar — Spreadsheet (mockup)</title>
+<link rel="stylesheet" href="mockup.css" />
+</head>
+<body>
+<div class="mock-banner">Static mockup · <b>07 — Spreadsheet view</b> · sortable ledger</div>
+
+<header class="app-header">
+  <div class="logo"><span class="mark">▦</span> THE&nbsp;DESK</div>
+  <a class="nav-link active" style="border:none;" href="01-grid.html">Calendar</a>
+  <a class="nav-link" href="02-settings.html">Settings</a>
+  <div class="header-spacer"></div>
+  <div class="user-chip"><span class="avatar">NK</span><span style="font-family:var(--mono);font-size:12px;">Nat&nbsp;K.</span></div>
+</header>
+
+<main class="app-main">
+
+  <div class="editorial-head">
+    <div class="kicker">Overview · Ledger</div>
+    <h1>All Content</h1>
+    <div class="lede">6 ROWS · SORTED BY PUBLISH ↑ · CLICK A STATUS TO CYCLE IT</div>
+  </div>
+
+  <!-- view switcher -->
+  <div class="view-switcher" style="margin-bottom:18px;">
+    <a class="view-tab" style="border:none;border-right:1px solid var(--border-strong);" href="01-grid.html">Board</a>
+    <a class="view-tab" style="border:none;border-right:1px solid var(--border-strong);" href="06-calendar.html">Calendar</a>
+    <button class="view-tab active">Spreadsheet</button>
+    <a class="view-tab" style="border:none;" href="08-sponsorships.html">Sponsorships</a>
+  </div>
+
+  <!-- filter bar -->
+  <div class="filterbar" style="margin-bottom:18px;">
+    <div class="search">🔍 <input placeholder="Search by title…" /></div>
+    <span class="chip-select">Platform · All</span>
+    <span class="chip-select">Progress · All</span>
+    <span class="chip-select">Project · All</span>
+    <span class="chip-select">$ Sponsored</span>
+  </div>
+
+  <div class="sheet-wrap">
+    <table class="sheet">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Platform</th>
+          <th>Project</th>
+          <th>Publish <span class="sort">↑</span></th>
+          <th>Production</th>
+          <th>Progress</th>
+          <th>Urgency</th>
+          <th>Sponsor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="t-title">Summer Q&amp;A — overdue cut</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#FF0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg> YouTube</span></td>
+          <td><span class="tag"><span class="swatch" style="background:#9aa98f"></span>Channel A</span></td>
+          <td class="overdue">30/06</td>
+          <td class="mono">20/06</td>
+          <td><span class="badge b-production"><span class="bdot"></span>In Production</span></td>
+          <td><span class="urgency critical">🚨 Critical</span></td>
+          <td class="mono">—</td>
+        </tr>
+        <tr>
+          <td class="t-title">Gear review reel</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#E1306C"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.43.7.83.9 1.4.18.4.37 1 .43 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.43.43-.83.7-1.4.9-.4.18-1 .37-2.2.43-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.43-.43-.7-.83-.9-1.4-.18-.4-.37-1-.43-2.2C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.43-.43.83-.7 1.4-.9.4-.18 1-.37 2.2-.43C8.4 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.58-1.58 1.58 1.58 0 0 1 1.58 1.58z"/></svg> Instagram</span></td>
+          <td><span class="tag"><span class="swatch" style="background:#c2a47e"></span>Sponsorships</span></td>
+          <td class="mono">02/07</td>
+          <td class="overdue">29/06</td>
+          <td><span class="badge b-notstarted"><span class="bdot"></span>Not Started</span></td>
+          <td><span class="urgency critical">🚨 Critical</span></td>
+          <td><span class="tag sponsor">$ AudioPro</span></td>
+        </tr>
+        <tr>
+          <td class="t-title">Behind the scenes vlog</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#ECE8E1"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.6a2.5 2.5 0 1 1-2.5-2.5c.26 0 .5.04.74.1V9.9a5.7 5.7 0 0 0-.74-.05A5.65 5.65 0 1 0 15.7 15.5V9.2a7.3 7.3 0 0 0 4.3 1.4V7.5a4.3 4.3 0 0 1-3.4-1.7z"/></svg> TikTok</span></td>
+          <td><span class="tag"><span class="swatch" style="background:#9aa98f"></span>Channel A</span></td>
+          <td class="mono">06/07</td>
+          <td class="mono">03/07</td>
+          <td><span class="badge b-production"><span class="bdot"></span>In Production</span></td>
+          <td><span class="urgency atrisk">⚠️ At Risk</span></td>
+          <td class="mono">—</td>
+        </tr>
+        <tr>
+          <td class="t-title">Newsletter teaser</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#9b988f"><circle cx="12" cy="12" r="10"/></svg> LinkedIn</span></td>
+          <td><span class="tag muted"><span class="swatch" style="background:#6b6961"></span>Ungrouped</span></td>
+          <td class="mono">11/07</td>
+          <td class="mono">—</td>
+          <td><span class="badge b-notstarted"><span class="bdot"></span>Not Started</span></td>
+          <td><span class="urgency attention">⏳ Needs Attn</span></td>
+          <td class="mono">—</td>
+        </tr>
+        <tr>
+          <td class="t-title">Tutorial: lighting basics 🔒</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#FF0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg> YouTube</span></td>
+          <td><span class="tag"><span class="swatch" style="background:#8fa6b0"></span>Education</span></td>
+          <td class="mono">14/07</td>
+          <td class="mono">09/07</td>
+          <td><span class="badge b-ready"><span class="bdot"></span>Ready</span></td>
+          <td><span class="urgency ontrack">✅ On Track</span></td>
+          <td class="mono">—</td>
+        </tr>
+        <tr>
+          <td class="t-title">Monthly recap</td>
+          <td><span class="platform"><svg viewBox="0 0 24 24" width="14" height="14" fill="#ECE8E1"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.6a2.5 2.5 0 1 1-2.5-2.5c.26 0 .5.04.74.1V9.9a5.7 5.7 0 0 0-.74-.05A5.65 5.65 0 1 0 15.7 15.5V9.2a7.3 7.3 0 0 0 4.3 1.4V7.5a4.3 4.3 0 0 1-3.4-1.7z"/></svg> TikTok</span></td>
+          <td><span class="tag"><span class="swatch" style="background:#9aa98f"></span>Channel A</span></td>
+          <td class="mono">01/07</td>
+          <td class="mono">—</td>
+          <td><span class="badge b-published"><span class="bdot"></span>Published</span></td>
+          <td><span class="urgency ontrack">✅ On Track</span></td>
+          <td><span class="tag sponsor">$ NordVPN</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

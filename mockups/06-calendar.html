@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Calendar — Calendar (mockup)</title>
+<link rel="stylesheet" href="mockup.css" />
+</head>
+<body>
+<div class="mock-banner">Static mockup · <b>06 — Calendar view</b> · publish / production / both toggle</div>
+
+<header class="app-header">
+  <div class="logo"><span class="mark">▦</span> THE&nbsp;DESK</div>
+  <a class="nav-link active" style="border:none;" href="01-grid.html">Calendar</a>
+  <a class="nav-link" href="02-settings.html">Settings</a>
+  <div class="header-spacer"></div>
+  <div class="user-chip"><span class="avatar">NK</span><span style="font-family:var(--mono);font-size:12px;">Nat&nbsp;K.</span></div>
+</header>
+
+<main class="app-main">
+
+  <div class="editorial-head">
+    <div class="kicker">Schedule · Month</div>
+    <h1>July 2026</h1>
+    <div class="lede">PLOTTING PUBLISH → PRODUCTION LEAD TIME</div>
+  </div>
+
+  <!-- view switcher -->
+  <div class="view-switcher" style="margin-bottom:18px;">
+    <a class="view-tab" style="border:none;border-right:1px solid var(--border-strong);" href="01-grid.html">Board</a>
+    <button class="view-tab active">Calendar</button>
+    <a class="view-tab" style="border:none;border-right:1px solid var(--border-strong);" href="07-spreadsheet.html">Spreadsheet</a>
+    <a class="view-tab" style="border:none;" href="08-sponsorships.html">Sponsorships</a>
+  </div>
+
+  <!-- calendar toolbar -->
+  <div class="cal-toolbar">
+    <button class="btn btn-sm">◀</button>
+    <span class="cal-month">July 2026</span>
+    <button class="btn btn-sm">▶</button>
+    <div style="flex:1"></div>
+    <span class="kicker" style="color:var(--text-faint)">Plot by</span>
+    <div class="segmented">
+      <span class="seg">Publish</span>
+      <span class="seg">Production</span>
+      <span class="seg active">Both</span>
+    </div>
+    <span class="chip-select">Platform · All</span>
+    <span class="chip-select">Project · All</span>
+  </div>
+
+  <p class="small muted" style="font-family:var(--mono);margin:0 0 12px;">
+    <span style="border-left:3px solid var(--text);padding-left:6px;">solid = publish</span>&nbsp;&nbsp;
+    <span style="border-left:3px dashed var(--text-faint);padding-left:6px;">dashed = production</span>
+  </p>
+
+  <!-- day-of-week header -->
+  <div class="cal-dow">
+    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+  </div>
+
+  <!-- calendar grid -->
+  <div class="calendar">
+    <!-- Row 1 -->
+    <div class="cal-cell dim"><span class="cal-daynum">28</span></div>
+    <div class="cal-cell dim"><span class="cal-daynum">29</span>
+      <div class="cal-event ghost u-critical">⚑ Gear review<span class="etype">PROD</span></div>
+    </div>
+    <div class="cal-cell dim"><span class="cal-daynum">30</span>
+      <div class="cal-event u-critical">⚑ Summer Q&amp;A<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell today"><span class="cal-daynum">1 · today</span>
+      <div class="cal-event u-ontrack">▶ Monthly recap<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">2</span>
+      <div class="cal-event u-critical">◉ Gear review<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">3</span>
+      <div class="cal-event ghost u-atrisk">⚑ BTS vlog<span class="etype">PROD</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">4</span></div>
+
+    <!-- Row 2 -->
+    <div class="cal-cell"><span class="cal-daynum">5</span></div>
+    <div class="cal-cell"><span class="cal-daynum">6</span>
+      <div class="cal-event u-atrisk">◉ BTS vlog<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">7</span></div>
+    <div class="cal-cell"><span class="cal-daynum">8</span></div>
+    <div class="cal-cell"><span class="cal-daynum">9</span>
+      <div class="cal-event ghost u-ontrack">⚑ Tutorial<span class="etype">PROD</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">10</span></div>
+    <div class="cal-cell"><span class="cal-daynum">11</span>
+      <div class="cal-event u-attention">◉ Newsletter teaser<span class="etype">PUB</span></div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="cal-cell"><span class="cal-daynum">12</span></div>
+    <div class="cal-cell"><span class="cal-daynum">13</span></div>
+    <div class="cal-cell"><span class="cal-daynum">14</span>
+      <div class="cal-event u-ontrack">▶ Tutorial: lighting<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">15</span></div>
+    <div class="cal-cell"><span class="cal-daynum">16</span></div>
+    <div class="cal-cell"><span class="cal-daynum">17</span></div>
+    <div class="cal-cell"><span class="cal-daynum">18</span></div>
+
+    <!-- Row 4 -->
+    <div class="cal-cell"><span class="cal-daynum">19</span></div>
+    <div class="cal-cell"><span class="cal-daynum">20</span></div>
+    <div class="cal-cell"><span class="cal-daynum">21</span></div>
+    <div class="cal-cell"><span class="cal-daynum">22</span></div>
+    <div class="cal-cell"><span class="cal-daynum">23</span>
+      <div class="cal-event ghost u-attention">⚑ Recap pt.2<span class="etype">PROD</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">24</span></div>
+    <div class="cal-cell"><span class="cal-daynum">25</span></div>
+
+    <!-- Row 5 -->
+    <div class="cal-cell"><span class="cal-daynum">26</span></div>
+    <div class="cal-cell"><span class="cal-daynum">27</span>
+      <div class="cal-event u-attention">◉ Recap pt.2<span class="etype">PUB</span></div>
+    </div>
+    <div class="cal-cell"><span class="cal-daynum">28</span></div>
+    <div class="cal-cell"><span class="cal-daynum">29</span></div>
+    <div class="cal-cell"><span class="cal-daynum">30</span></div>
+    <div class="cal-cell"><span class="cal-daynum">31</span></div>
+    <div class="cal-cell dim"><span class="cal-daynum">1</span></div>
+  </div>
+
+  <!-- no-production-date rail -->
+  <div class="cal-rail">
+    <h3>No production date — won't appear on the production layer (3)</h3>
+    <div class="rail-items">
+      <span class="cal-event u-attention" style="border-left-width:3px;">Newsletter teaser</span>
+      <span class="cal-event u-ontrack" style="border-left-width:3px;">Monthly recap</span>
+      <span class="cal-event u-critical" style="border-left-width:3px;">Summer Q&amp;A</span>
+    </div>
+  </div>
+
+</main>
+<script src="theme.js"></script>
+</body>
+</html>

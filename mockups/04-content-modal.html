@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Calendar — New Content modal (mockup)</title>
+<link rel="stylesheet" href="mockup.css" />
+</head>
+<body>
+<div class="mock-banner">Static mockup · <b>04 — New / Edit Content modal</b> · shown over a dimmed grid</div>
+
+<!-- dimmed background hint -->
+<div style="filter:blur(2px);opacity:.4;padding:24px;">
+  <header class="app-header"><div class="logo"><span class="mark">▦</span> THE&nbsp;DESK</div></header>
+</div>
+
+<div class="overlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h2>New Content</h2>
+      <button class="close">×</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="field">
+        <label>Title <span class="required">*</span></label>
+        <input class="input" placeholder="e.g. Summer Q&amp;A — overdue cut" />
+      </div>
+
+      <!-- Platform picker -->
+      <div class="field">
+        <label>Platform <span class="required">*</span></label>
+        <div class="pp-group-label">First-class</div>
+        <div class="pp-grid">
+          <div class="pp-opt selected">
+            <svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>
+            YouTube
+          </div>
+          <div class="pp-opt">
+            <svg viewBox="0 0 24 24" fill="#d62976"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.43.7.83.9 1.4.18.4.37 1 .43 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.43.43-.83.7-1.4.9-.4.18-1 .37-2.2.43-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.43-.43-.7-.83-.9-1.4-.18-.4-.37-1-.43-2.2C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.43-.43.83-.7 1.4-.9.4-.18 1-.37 2.2-.43C8.4 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.58-1.58 1.58 1.58 0 0 1 1.58 1.58z"/></svg>
+            Instagram
+          </div>
+          <div class="pp-opt">
+            <svg viewBox="0 0 24 24" fill="#010101"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.6a2.5 2.5 0 1 1-2.5-2.5c.26 0 .5.04.74.1V9.9a5.7 5.7 0 0 0-.74-.05A5.65 5.65 0 1 0 15.7 15.5V9.2a7.3 7.3 0 0 0 4.3 1.4V7.5a4.3 4.3 0 0 1-3.4-1.7z"/></svg>
+            TikTok
+          </div>
+        </div>
+        <div class="pp-group-label">Others</div>
+        <select class="select">
+          <option>Select another platform…</option>
+          <option>LinkedIn</option>
+          <option>X / Twitter</option>
+          <option>Facebook</option>
+          <option>Threads</option>
+          <option>Pinterest</option>
+          <option>Snapchat</option>
+          <option>Twitch</option>
+          <option>Bluesky</option>
+        </select>
+      </div>
+
+      <!-- Dates -->
+      <div class="row-2">
+        <div class="field">
+          <label>Publish date <span class="required">*</span></label>
+          <input class="input" type="date" value="2026-07-02" />
+        </div>
+        <div class="field">
+          <label>Production date <span class="optional">(optional)</span></label>
+          <input class="input" type="date" />
+          <span class="hint">If this passes and the post isn't in production, it becomes Critical.</span>
+        </div>
+      </div>
+
+      <!-- Project -->
+      <div class="field">
+        <label>Project <span class="optional">(optional)</span></label>
+        <select class="select">
+          <option>Ungrouped</option>
+          <option>Channel A</option>
+          <option>Education</option>
+          <option>Sponsorships</option>
+        </select>
+      </div>
+
+      <!-- Sponsorship -->
+      <div class="field">
+        <div class="sponsor-block">
+          <div class="sb-head">
+            <label>$ Sponsored content</label>
+            <span class="switch"><input type="checkbox" checked><span class="track"></span></span>
+          </div>
+          <div class="row-2" style="margin-top:12px;">
+            <div class="field" style="margin:0;">
+              <label>Sponsor brand <span class="required">*</span></label>
+              <input class="input" placeholder="e.g. AudioPro" value="AudioPro" />
+            </div>
+            <div class="field" style="margin:0;">
+              <label>Deal notes <span class="optional">(optional)</span></label>
+              <input class="input" placeholder="e.g. code GEAR15, 1× reel" />
+            </div>
+          </div>
+          <p class="hint" style="margin-top:8px;">Sponsored posts are kept in the <b>Sponsorship archive</b> even after publishing.</p>
+        </div>
+      </div>
+
+      <!-- Notes -->
+      <div class="field">
+        <label>Notes <span class="optional">(optional)</span></label>
+        <textarea class="input" placeholder="Anything to remember about this post…"></textarea>
+      </div>
+
+      <!-- Media upload (disabled) -->
+      <div class="field">
+        <label>Media <span class="optional">(optional)</span></label>
+        <div class="media-drop disabled" title="Coming soon">
+          <span class="coming-soon">Coming Soon</span>
+          ⬆ Drag &amp; drop or click to upload
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-foot">
+      <button class="btn">Cancel</button>
+      <button class="btn btn-primary">Save Content</button>
+    </div>
+  </div>
+</div>
+<script src="theme.js"></script>
+</body>
+</html>

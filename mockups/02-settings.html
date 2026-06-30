@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Calendar — Settings (mockup)</title>
+<link rel="stylesheet" href="mockup.css" />
+</head>
+<body>
+<div class="mock-banner">Static mockup · <b>02 — Settings</b> · visual direction only</div>
+
+<header class="app-header">
+  <div class="logo"><span class="mark">▦</span> THE&nbsp;DESK</div>
+  <a class="nav-link" href="01-grid.html">Calendar</a>
+  <a class="nav-link active">Settings</a>
+  <div class="header-spacer"></div>
+  <div class="user-chip"><span class="avatar">NK</span><span class="small">Nat K.</span></div>
+</header>
+
+<main class="app-main">
+  <div class="settings-wrap">
+    <!-- side nav -->
+    <nav class="settings-nav">
+      <a class="active">Projects</a>
+      <a>Card Display</a>
+      <a>Platforms</a>
+      <a>AI Behavior</a>
+      <a>Account</a>
+    </nav>
+
+    <div>
+      <!-- ===== Projects ===== -->
+      <section class="panel">
+        <h2>Projects</h2>
+        <p class="sub">Group content and tasks. Tasks inherit a project from their linked content.</p>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="swatch-lg" style="background:#9aa98f"></span> Channel A
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sm">Rename</button>
+            <button class="btn btn-sm">Recolor</button>
+            <button class="btn btn-sm btn-ghost">Delete</button>
+          </div>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="swatch-lg" style="background:#8fa6b0"></span> Education
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sm">Rename</button>
+            <button class="btn btn-sm">Recolor</button>
+            <button class="btn btn-sm btn-ghost">Delete</button>
+          </div>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="swatch-lg" style="background:#c2a47e"></span> Sponsorships
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sm">Rename</button>
+            <button class="btn btn-sm">Recolor</button>
+            <button class="btn btn-sm btn-ghost">Delete</button>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-sm" style="margin-top:8px;">+ New Project</button>
+      </section>
+
+      <!-- ===== Card Display ===== -->
+      <section class="panel">
+        <h2>Card Display</h2>
+        <p class="sub">Same toggles as the toolbar's Customize View. Hidden fields are removed from every card.</p>
+        <label class="menu-row">Platform <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Countdown / Days until publish <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Progress badge <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Urgency rank <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Project tag <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Linked tasks <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+        <label class="menu-row">Notes preview <span class="switch"><input type="checkbox"><span class="track"></span></span></label>
+        <label class="menu-row">Publish date <span class="switch"><input type="checkbox" checked><span class="track"></span></span></label>
+      </section>
+
+      <!-- ===== Platforms ===== -->
+      <section class="panel">
+        <h2>Platforms</h2>
+        <p class="sub">Drag to reorder priority. First-class platforms get a filter chip and appear at the top of the picker; the rest live under <b>Others</b>.</p>
+
+        <div class="pp-group-label">First-class</div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>
+            YouTube
+          </div>
+          <label class="switch"><input type="checkbox" checked><span class="track"></span></label>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#d62976"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.43.7.83.9 1.4.18.4.37 1 .43 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.43.43-.83.7-1.4.9-.4.18-1 .37-2.2.43-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.43-.43-.7-.83-.9-1.4-.18-.4-.37-1-.43-2.2C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.43-.43.83-.7 1.4-.9.4-.18 1-.37 2.2-.43C8.4 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.58-1.58 1.58 1.58 0 0 1 1.58 1.58z"/></svg>
+            Instagram
+          </div>
+          <label class="switch"><input type="checkbox" checked><span class="track"></span></label>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#010101"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.6a2.5 2.5 0 1 1-2.5-2.5c.26 0 .5.04.74.1V9.9a5.7 5.7 0 0 0-.74-.05A5.65 5.65 0 1 0 15.7 15.5V9.2a7.3 7.3 0 0 0 4.3 1.4V7.5a4.3 4.3 0 0 1-3.4-1.7z"/></svg>
+            TikTok
+          </div>
+          <label class="switch"><input type="checkbox" checked><span class="track"></span></label>
+        </div>
+
+        <div class="pp-group-label" style="margin-top:14px;">Others</div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#6b7280"><circle cx="12" cy="12" r="10"/></svg>
+            LinkedIn
+          </div>
+          <label class="switch"><input type="checkbox"><span class="track"></span></label>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#000"><path d="M18 2h3l-7 8 8 12h-6l-5-7-6 7H1l8-9L1 2h6l4 6zm-1 18h2L7 4H5z"/></svg>
+            X / Twitter
+          </div>
+          <label class="switch"><input type="checkbox"><span class="track"></span></label>
+        </div>
+        <div class="list-row">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span class="drag">⋮⋮</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.24 2.7.24v3h-1.5c-1.5 0-1.9.92-1.9 1.86V12h3.3l-.53 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg>
+            Facebook
+          </div>
+          <label class="switch"><input type="checkbox"><span class="track"></span></label>
+        </div>
+        <p class="hint" style="margin-top:6px;">Toggle on to promote a platform to first-class.</p>
+      </section>
+
+      <!-- ===== AI Behavior ===== -->
+      <section class="panel">
+        <h2>AI Behavior <span class="muted small">(automation preferences)</span></h2>
+        <p class="sub">Controls the deterministic urgency engine &amp; Quick Organize prompts. No external AI is used in the MVP.</p>
+        <label class="menu-row">Skip progress audit during Quick Organize <span class="switch"><input type="checkbox"><span class="track"></span></span></label>
+        <label class="menu-row">Skip override check during Quick Organize <span class="switch"><input type="checkbox"><span class="track"></span></span></label>
+        <div class="field" style="margin-top:14px;max-width:340px;">
+          <label>Default decision for new manual overrides</label>
+          <select class="select">
+            <option>Ask me each time</option>
+            <option>Let AI override automatically</option>
+            <option>Always keep my setting (lock)</option>
+          </select>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="theme.js"></script>
+</body>
+</html>
